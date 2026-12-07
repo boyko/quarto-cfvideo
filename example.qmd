@@ -1,0 +1,20 @@
+---
+title: "cfvideo example"
+filters:
+  - cfvideo
+videos-url: "https://manim-videos.manim-videos.workers.dev/videos/labour/{id}-bg.mp4"
+---
+
+## Shortcode
+
+{{< cfvideo production-function-linear title="Linear production function" caption="A Manim video served by a Cloudflare Worker" >}}
+
+## Image syntax, cross-referenced
+
+![Linear production function](production-function-linear.mp4){#fig-pf}
+
+See @fig-pf.
+
+## Inline
+
+A video inside a sentence: {{< cfvideo production-function-linear >}}
