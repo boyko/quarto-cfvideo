@@ -15,7 +15,7 @@ plain link to the video.
 ## Install
 
 ```bash
-quarto add boyko/quarto-cfvideo@v1.0.0
+quarto add boyko/quarto-cfvideo@v1.1.0
 ```
 
 This copies the extension into `_extensions/cfvideo/`; commit that folder. To
@@ -33,7 +33,7 @@ videos-url: "https://manim-videos.example.workers.dev/videos/labour/{id}-bg.mp4"
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
-| `videos-url` | required | URL template; `{id}` is replaced by the video id. Without `{id}` it is a prefix: `<prefix>/<id>.mp4`. |
+| `videos-url` | required | URL template; `{id}` is replaced by the video id (folders allowed, e.g. `ts/kpss-numerator`). Without `{id}` it is a prefix: `<prefix>/<id>.mp4`. |
 | `videos-poster-dir` | `posters` | Project folder with posters named `<id>.jpg`. List it under `project: resources:` so Quarto copies it. |
 | `videos-poster-default` | built-in | Project file used when a video has no poster of its own; `none` for no poster. Without it, a built-in dark frame with a play button is used. |
 

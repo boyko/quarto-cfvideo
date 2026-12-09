@@ -14,9 +14,10 @@ function M.meta_string(meta, key, default)
   return s
 end
 
--- Video id = the reference without folders and without a .mp4/.webm extension.
+-- Video id = the reference without a .mp4/.webm extension. Folders are kept,
+-- so "ts/kpss-numerator" resolves to <template with id "ts/kpss-numerator">.
 function M.video_id(ref)
-  local name = ref:gsub("[?#].*$", ""):match("([^/]+)$") or ref
+  local name = ref:gsub("[?#].*$", ""):gsub("^%./", ""):gsub("^/+", "")
   return (name:gsub("%.[Mm][Pp]4$", ""):gsub("%.[Ww][Ee][Bb][Mm]$", ""))
 end
 
